@@ -1,2 +1,4 @@
-print("Hello, Suhail!")
-print("My software engineering journey has started.")
+name = "Suhail"
+age = 25
+print("My name is", name)
+print("My age is", age)
